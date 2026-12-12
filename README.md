@@ -1,4 +1,4 @@
-Licence note (December 7th, 2026): the LICENSE file is the only licence for this repository. Older mentions of the MIT License or AG-SML v1.0 in these files are out of date.
+Licence note: the LICENSE file is the only licence for this repository. Older mentions of the MIT License or AG-SML v1.0 in these files are out of date.
 
 # AlphaProMega v3.3 – Eternal Public Edition
 The truth engine the internet can no longer corrupt · December 2025 · Open-source · Copy-paste · Works today
